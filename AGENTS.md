@@ -164,3 +164,8 @@ No code change required — the OS version check was removed. The script works o
 - **LaunchDaemon restart loop** — the 10-second sleep at end of `wireless.sh` is intentional; do not remove it
 - **Multiple WiFi interfaces** — `toggle_wifi()` iterates all interfaces returned by `get_wifi_interfaces()` via a `while IFS= read` loop; failures are accumulated so no interface is left in a split state
 - **`actions/create-release@v1` deprecation** — `release.yml` uses this deprecated action; migrate to `gh release create` when updating
+
+## Shared skills
+
+Source: `@url:https://github.com/mattpocock/skills`.
+In Hermes, call `skill_view` for matching work: `writing-for-agents` (agent docs), `codebase-design` (modules/interfaces), `domain-modeling` (domain models/ADRs), `pr` (PR bodies). No slash commands needed; profile skills update weekly.
